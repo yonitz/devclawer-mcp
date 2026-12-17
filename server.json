@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.devclawer/mcp",
+  "title": "DevClawer Engineering Studio",
+  "description": "Query DevClawer's AI agent, edge hardware, and SaaS capabilities or submit a project inquiry.",
+  "version": "1.0.0",
+  "websiteUrl": "https://devclawer.com",
+  "repository": {
+    "url": "https://github.com/yonitz/devclawer-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://devclawer.com/mcp"
+    }
+  ]
+}
